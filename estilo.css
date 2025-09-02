@@ -1,0 +1,94 @@
+/*estiliza todas as paginas */
+body { /*o conteudo fica colado nas bordas */
+            margin: 0;
+        }
+
+        .container {
+            display: grid;
+        }
+
+        header {/*colunas e cor do cabeçalho */
+            grid-column-start: 1;
+            grid-column-end: 12;
+            background-color: #9992cd;
+        }
+
+        .menu {/*posição e espaço do menu de navegação*/
+            grid-column-start: 6;
+            grid-column-end: 12;
+            justify-content: center;/*centraliza o menu*/
+            gap: 20px;/*https://nekocalc.com/px-to-rem-converter*/
+        }
+
+
+        .imagem_index {/*justificação da imagem */
+            grid-column-start: 1;
+            grid-column-end: 5;
+            padding-left: 70px;
+            padding-right: 70px;
+        }
+
+        .principal {/*o texto justificado */
+            grid-column-start: 2;
+            grid-column-end: 12;
+            padding-left: 15px;
+            padding-right: 15px;
+            text-align: left;
+            color:black;
+            
+
+        }
+
+        footer {/* o rodapé, ocupa todas as colunas e é centralizado */
+            grid-column-start: 1;
+            grid-column-end: 13;
+            background-color: #9992cd;
+            color: white;
+            text-align: center;
+            
+           
+        }
+/* foi removido as bolinhas da lista, os links ficam lado a lado e adiciona borda e espaços*/
+        ul {
+            list-style-type: none;
+            color: black;
+            
+        }
+
+        a,
+        a:link {
+            text-decoration: none;
+            padding: 8px 16px;
+            border: solid #9992cd 1px;
+        }
+
+        li {
+            float: left;
+        }
+
+        a:hover {
+            background-color: #9992cd;
+            color: white;
+        }
+/*reorganização pra quando a tela for menor que 767px */
+
+        /* media query para dispositivos móveis */
+        @media only screen and (max-width: 767px) {
+            .wrapper {
+                grid-column-start: 1;
+                grid-column-end: 1;
+
+            }
+
+            .imagem_index {
+                grid-column-start: 1;
+                grid-column-end: 1;
+
+            }
+
+            .principal {
+                grid-column-start: 1;
+                grid-column-end: 1;
+
+            }
+        }
